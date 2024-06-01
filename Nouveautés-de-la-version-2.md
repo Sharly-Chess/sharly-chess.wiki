@@ -61,21 +61,21 @@ A voir :
 
 La page d'accueil se lance automatiquement au démarrage du serveur web et renseigne sur tous les évènements configurés sur le serveur.
 
-![Page d'accueil](https://github.com/papi-web-org/papi-web/tree/dev/docs/images/home.jpg)
+![Page d'accueil](https://github.com/papi-web-org/papi-web/blob/dev/docs/images/home.jpg)
 
 ## Une page par évènement
 
 Une page par évènement précise toutes les caractéristiques de l'évènement.
 
-![Informations](https://github.com/papi-web-org/papi-web/tree/dev/docs/images/event-infos.jpg)
+![Informations](https://github.com/papi-web-org/papi-web/blob/dev/docs/images/event-infos.jpg)
 
-![Tournois](https://github.com/papi-web-org/papi-web/tree/dev/docs/images/event-tournaments.jpg)
+![Tournois](https://github.com/papi-web-org/papi-web/blob/dev/docs/images/event-tournaments.jpg)
 
-![Écrans](https://github.com/papi-web-org/papi-web/tree/dev/docs/images/event-screens.jpg)
+![Écrans](https://github.com/papi-web-org/papi-web/blob/dev/docs/images/event-screens.jpg)
 
-![Écrans rotatifs](https://github.com/papi-web-org/papi-web/tree/dev/docs/images/event-rotators.jpg)
+![Écrans rotatifs](https://github.com/papi-web-org/papi-web/blob/dev/docs/images/event-rotators.jpg)
 
-![Timer](https://github.com/papi-web-org/papi-web/tree/dev/docs/images/event-timer.jpg)
+![Timer](https://github.com/papi-web-org/papi-web/blob/dev/docs/images/event-timer.jpg)
 
 ## Simplification de l'affichage multi-écrans
 
@@ -88,7 +88,7 @@ part = 7
 parts = 12
 ```
 
-![Affichage standard des appariements](https://github.com/papi-web-org/papi-web/tree/dev/docs/images/pairings-screen-1.jpg)
+![Affichage standard des appariements](https://github.com/papi-web-org/papi-web/blob/dev/docs/images/pairings-screen-1.jpg)
 
 
 ## Présentation des écrans en plusieurs colonnes
@@ -100,7 +100,7 @@ Pour un meilleur affichage, tous les écrans peuvent être présentés en multi-
 type = boards
 columns = 2
 ```
-![Affichage des appariements en deux colonnes](https://github.com/papi-web-org/papi-web/tree/dev/docs/images/pairings-screen-2.jpg)
+![Affichage des appariements en deux colonnes](https://github.com/papi-web-org/papi-web/blob/dev/docs/images/pairings-screen-2.jpg)
 
 ## Affichage des appariements par ordre alphabétique
 
@@ -111,7 +111,7 @@ Pour les tournois à forte participation (à partir d'une centaine de joueur·eu
 type = players
 ```
 
-![Appariements par ordre alphabétique](https://github.com/papi-web-org/papi-web/tree/dev/docs/images/players-screen.jpg)
+![Appariements par ordre alphabétique](https://github.com/papi-web-org/papi-web/blob/dev/docs/images/players-screen.jpg)
 
 À voir : [Affichage des appariements par ordre alphabétique](23-pairings-by-player.md)
 
@@ -236,7 +236,7 @@ Les données personnelles des joueur·euses (numéro de téléphone et adresse �
 
 Les écrans de saisie permettent d'enregistrer les coups illégaux des joueur·euses.
 
-![Enregistrement des coups illégaux](https://github.com/papi-web-org/papi-web/tree/dev/docs/images/illegal-moves.jpg)
+![Enregistrement des coups illégaux](https://github.com/papi-web-org/papi-web/blob/dev/docs/images/illegal-moves.jpg)
 
 ## Pointage des joueur·euses (à partir de la version 2.3)
 
@@ -244,7 +244,7 @@ Le statut (pointé·e/non pointé·e) est indiqué en temps-réel sur la liste d
 
 Le pointage peut être réalisé depuis les écrans de saisie.
 
-![Affichage du pointage](https://github.com/papi-web-org/papi-web/tree/dev/docs/images/check-in.jpg)
+![Affichage du pointage](https://github.com/papi-web-org/papi-web/blob/dev/docs/images/check-in.jpg)
 
 > [!NOTE]
 > Le pointage effectué sur la plateforme ChessEvent remplace celui fait dans les fichiers Papi, directement avec Papi ou avec Papi-web ; il est donc déconseillé d'utiliser à la fois ChessEvent et Papi-web pour le pointage.
