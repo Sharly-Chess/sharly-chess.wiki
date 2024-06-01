@@ -5,7 +5,7 @@
 Commencer ici: [Résumé en français](https://github.com/papi-web-org/papi-web/wiki/R%C3%A9sum%C3%A9-(FR))
 
 > [!NOTE]
-> Le portage des pages sur le wiki n'est pas terminé, aussi 
+> Le portage des pages sur le wiki n'est pas terminé.
 
 ## English version
 
