@@ -8,12 +8,11 @@
 Dans ce tutoriel, je vais vous montrer comment créer et gérer un événement simpliste, à partir d'une installation minimale de papi-web.
 
 > [!NOTE]
-> Dans tout ce tutoriel, je vais osciller entre l'utilisation de joueur et joueuse pour désigner les personne participant à votre événement.
-> Cet emploi est un choix pour représenter une certaine diversité
+> Dans tout ce tutoriel, je vais utiliser le féminin neutre.
 
 > [!TIP]
 > Il est plus facile de dupliquer et d'éditer un événement déjà existant que de créer un événement de zéro.  
-> Ici, je réponds à la demande de plusieurs utilisateur⋅ices qui n'ont pas compris comment créer leur évènement.
+> Ici, je réponds à la demande de plusieurs utilisatrices qui n'ont pas compris comment créer leur évènement.
 
 Pour avoir une installation minimale, lancez un des fichiers `server.bat`, `ffe.bat` ou `chessevent.bat`, et répondez non aux questions proposées sur l'éventuelle récupération d'une autre version, ainsi que la population des bases de données.
 Ces bases de données correspondent à des événements ayant utilisé papi-web par le passé, ainsi que quelques bases de données minimales pour la duplication d'événements.
@@ -44,7 +43,7 @@ Cela ouvre une boite de dialogue vous demandant de remplir certaines information
 > Pour remplir la case "identifiant" de toutes les boites de dialogue, je vous conseille de vous limiter aux lettres sans accent, chiffres, et symboles `-` et `_`.
 > Cela pourrait vous éviter des désagréments lors de la création du fichier de base de données sur certaines plateformes.
 
-Pensez également à rendre votre événement public, ou vos joueurs ne pourront pas rentrer leurs scores ! :wink:   
+Pensez également à rendre votre événement public, ou vos joueuses ne pourront pas rentrer leurs scores ! :wink:   
 Même si vous ne remplissez pas les champs de date de début et de fin, vous pourrez toujours trouver votre événement.
 
 Une fois cela fait, vous arriverez sur la page dans l'image ci-dessous.
@@ -57,6 +56,7 @@ Les autres onglets permettent de configurer des fonctionnalités plus avancées,
 ## Création d'un tournoi
 
 Une fois sur l'onglet tournoi, vous pouvez voir la page vide, comme dans l'image.
+
 ![Page des tournois de l'événement "tournoi-interne", vide pour l'instant. En haut, une icône de fleche vers la gauche et des onglets "tournoi-interne", "Tournois" (le seul actif), "Écrans", "Familles", "Écrans rotatifs", "Chronomètres", "ChessEvent", "Messages", puis des boutons gris "1", "2", "3", un bouton bleu "4", et un bouton gris "6". En dessous, une ligne avec un cadenas vert ouvert, un texte "Tournoi interne de Domloup - Tournois", puis un bouton bleu contenant l'icône pour rafraichir le cadre, et un bouton bleu "Créer un tournoi". En dessous, une ligne de texte "Aucun tournoi."](https://github.com/papi-web-org/papi-web/blob/dev/docs/images/tutorials/simple-event/page-accueil-tournois-vide.png)
 
 Cliquer sur "Créer un tournoi" vous ouvre une boite de dialogue où vous devez insérer les informations essentielles.
@@ -114,9 +114,9 @@ Attention à ne pas utiliser les boutons de votre navigateur web s'ils sont acti
 > [!IMPORTANT]
 > En tant qu'administrateur de papi-web, vous avez un accès privilégié sur les événements.  
 > En particulier, vous avez accès à une palette plus importante de résultats et la possibilité de modifier un résultat déjà entré.  
-> Vous avez également accès au événements et écrans privés, contrairement aux joueurs.  
-> Pour laisser vous joueur⋅euses saisir leurs résultats, cliquez sur le lien de la ligne "Depuis le réseau local (LAN/WAN)".  
-> Je continuerai ce tutoriel avec les pouvoirs d'administration, les joueurs ont simplement moins d'informations au pointage, moins de résultats disponibles sur les écrans de saisie et n'ont pas la possibilité de supprimer un résultat déjà rentré.
+> Vous avez également accès au événements et écrans privés, contrairement aux joueuses.  
+> Pour laisser vous joueuses saisir leurs résultats, cliquez sur le lien de la ligne "Depuis le réseau local (LAN/WAN)".  
+> Je continuerai ce tutoriel avec les pouvoirs d'administration, les joueuses ont simplement moins d'informations au pointage, moins de résultats disponibles sur les écrans de saisie et n'ont pas la possibilité de supprimer un résultat déjà rentré.
 
 Une fois sur la partie publique, vous pouvez voir votre événement sur la page d'accueil.
 
@@ -132,9 +132,9 @@ En cliquant dessus, vous verrez l'écran que vous avez créé.
 
 Avant le début du tournoi, vous vous trouverez sur l'écran de pointage.
 
-![Écran de pointage, la ligne de titre est "Tournoi interne (pointage)". Cet écran contient deux colonnes de titre "Joueur⋅euse / Elo". Chaque ligne représente un joueur et contient une case (qui peut être cochée), une emoji qui peut être "A", "B", ou "N" en fonction de la licence FFE du joueur, le drapeau de sa fédération, son nom de famille, son prénon, et son classement ELO (suivi d'un marqueur de type de classement : F pour FIDE, N pour National, et E pour Estimé). Suivant les joueurs une ligne de copyrght. Tout en bas à droite de l'écran, un bouton rouge pour sortir de l'écran](https://github.com/papi-web-org/papi-web/blob/dev/docs/images/tutorials/simple-event/ecran-pointage.png)
+![Écran de pointage, la ligne de titre est "Tournoi interne (pointage)". Cet écran contient deux colonnes de titre "Joueur⋅euse / Elo". Chaque ligne représente une joueuse et contient une case (qui peut être cochée), une emoji qui peut être "A", "B", ou "N" en fonction de la licence FFE de la joueuse, le drapeau de sa fédération, son nom de famille, son prénon, et son classement ELO (suivi d'un marqueur de type de classement : F pour FIDE, N pour National, et E pour Estimé). Suivant les joueuses une ligne de copyrght. Tout en bas à droite de l'écran, un bouton rouge pour sortir de l'écran](https://github.com/papi-web-org/papi-web/blob/dev/docs/images/tutorials/simple-event/ecran-pointage.png)
 
-En cliquant sur une ligne, vous aurez une boite de dialogue permettant de pointer un joueur.
+En cliquant sur une ligne, vous aurez une boite de dialogue permettant de pointer une joueuse.
 
 ![Boite de dialogue de pointage, comprenant une indication pointage en haut à gauche, un bouton blanc contenant "POINTER", le nom et l'ELO de la personne, et en bas de la boite de dialogue un bouton gris "Annuler"](https://github.com/papi-web-org/papi-web/blob/dev/docs/images/tutorials/simple-event/modal-pointage.png)
 
@@ -145,8 +145,8 @@ Une fois qu'une joueuse est pointée, il est possible de la dépointer en cliqua
 Une fois le pointage terminé, toutes les joueuses non pointées seront mises forfait pour l'ensemble du tournoi, les autres seront disponibles pour l'appariement.
 
 > [!CAUTION]
-> Si vous ne laissez pas vos joueurs pointer eux-même, par exemple sur une tablette, n'affichez pas cet écran et ne pointez aucun joueur.  
-> Si vous pointez un joueur, tous les autres seront considérés forfait, et vous devrez manuellement mettre un retour général à tout le monde.
+> Si vous ne laissez pas vos joueuses pointer elles-mêmes, par exemple sur une tablette, n'affichez pas cet écran et ne pointez aucune joueuse.  
+> Si vous pointez une joueuse, toutes les autres seront considérées forfait, et vous devrez manuellement mettre un retour général à tout le monde.
 
 ### Saisie des résultats
 
@@ -158,7 +158,7 @@ Cliquez simplement sur une ligne pour ouvrir une boite de dialogue de saisie de 
 
 ![Boite de dialogue de saisie de résultat, version arbitre. En haut à gauche une indication "Entrez le résultat" suivent trois lignes de boutons. La première ligne représente les résultats "classiques" : "GAIN BLANCS 1-0", "NULLE 1/2 - 1/2" et "GAIN NOIRS 0-1", ces boutons sont tous entourés de bleu, et respectivement de fond blanc, de fond gris clair, et de fond noir. La deuxième ligne représente les forfaits : "GAIN BLANCS PAR FORFAIT 1 - F", "DOUBLE FORFAIT F - F", "GAINS NOIRS PAR FORFAIT F - 1", ces boutons sont entourés de rouge et de même couleur que les résultats classiques, avec lequels ils sont alignés. Sur la troisème ligne un bouton gris foncé "Annuler"](https://github.com/papi-web-org/papi-web/blob/dev/docs/images/tutorials/simple-event/modal-resultat-vide.png)
 
-Si vous ou vos joueurs avez fait une erreur, vous pouvez cliquer sur une ligne déjà remplie, et vous verrez une boite de dialogue légèrement différente.
+Si vous ou vos joueuses avez fait une erreur, vous pouvez cliquer sur une ligne déjà remplie, et vous verrez une boite de dialogue légèrement différente.
 
 ![Boite de dialogue de saisie de résultat, version arbitre. En haut à gauche une indication "Entrez le résultat" suivent trois lignes de boutons. La première ligne représente les résultats "classiques" : "GAIN BLANCS 1-0", "NULLE 1/2 - 1/2" et "GAIN NOIRS 0-1", ces boutons sont tous entourés de bleu, et respectivement de fond blanc, de fond gris clair, et de fond noir. La deuxième ligne représente les forfaits : "GAIN BLANCS PAR FORFAIT 1 - F", "DOUBLE FORFAIT F - F", "GAINS NOIRS PAR FORFAIT F - 1", ces boutons sont entourés de rouge et de même couleur que les résultats classiques, avec lequels ils sont alignés. Sur la troisème ligne un bouton sur fond gris clair entouré de rouge "EFFACER LE RÉSULTAT", et un bouton sur fond gris entouré de bleu "Annuler"](https://github.com/papi-web-org/papi-web/blob/dev/docs/images/tutorials/simple-event/modal-resultat-vide.png)
 
