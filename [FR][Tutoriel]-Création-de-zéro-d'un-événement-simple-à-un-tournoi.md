@@ -1,7 +1,8 @@
 # Création d'un événement simple sur papi-web
 
-> [!WARNING]
-> Ce tutoriel est en attente de relecture.
+> [!IMPORTANT]
+> Ce tutoriel a été réalisé pour la version 2.4.16 de Papi-web.
+> Si vous le lisez plus tard, il se peut que certaines fonctionnalités soient ajoutées ou déplacées.
 
 ## Introduction
 
